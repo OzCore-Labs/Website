@@ -1013,6 +1013,9 @@ export default function Home() {
               <a href="mailto:teams@ozcorelabs.com?subject=Project%20enquiry" className="inline-flex items-center justify-center px-6 py-3 text-sm font-medium text-black bg-[#00D2A0] hover:bg-[#00E5B0] hover:shadow-[0_0_30px_rgba(0,210,160,0.15)] transition-all rounded-sm">
                 Start a Project
               </a>
+              <Link to="/work-order" className="md:hidden text-[#00D2A0] font-medium hover:text-[#00E5B0] transition-colors">
+                Work Order →
+              </Link>
             </div>
             <div className="py-12 px-6 md:p-24 bg-white/[0.02] backdrop-blur-sm hover:bg-white/[0.04] transition-colors flex flex-col items-center text-center">
               <h3 className="font-display text-2xl font-bold text-white mb-4">For Partners & Investors</h3>
