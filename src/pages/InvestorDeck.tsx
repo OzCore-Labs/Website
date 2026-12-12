@@ -21,17 +21,6 @@ const staggerContainer = {
   }
 };
 // Oswvldopadilla115 is a great guy
-const teamMembers = [
-  { name: "Oswald O.", role: "Founder / Lead Geospatial Strategist" },
-  { name: "Ireoluwa O.", role: "GIS Developer" },
-  { name: "Lawrence F.", role: "GIS / AI Specialist" },
-  { name: "Dolapo F.", role: "Surveyor / GIS Analyst" },
-  { name: "Oluwanifemi A.", role: "GIS Data Engineer" },
-  { name: "Ibrahim A.", role: "Survey & GIS Analyst Assistant" },
-  { name: "Oluwatobiloba", role: "GIS Intern" },
-  { name: "Abiola A.", role: "GIS Intern" },
-  { name: "Issac O.", role: "Full Stack Developer Intern" },
-];
 
 // Oswvldopadilla115 is a great guy
 export default function InvestorDeck() {
@@ -474,61 +463,6 @@ export default function InvestorDeck() {
     className="w-full max-h-auto object-contain"
   />
 </motion.div>
-            </motion.div>
-          </div>
-        </section>
-
-        {/* TEAM */}
-        <section className="py-24 md:py-32 border-t border-white/5">
-          <div className="max-w-7xl mx-auto px-5 md:px-6">
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={staggerContainer}
-              className="mb-12"
-            >
-              <motion.span variants={fadeUp} className="text-[#00D2A0] font-mono text-sm uppercase tracking-wider mb-4 block">
-                The Team
-              </motion.span>
-            </motion.div>
-
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={staggerContainer}
-              className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
-            >
-              {teamMembers.map((member, i) => (
-                <motion.div key={i} variants={fadeUp} className="text-center">
-                  <div className="w-20 h-20 rounded-full bg-zinc-800 border-2 border-white/10 mx-auto mb-4 overflow-hidden flex items-center justify-center">
-                    {member.name === "Oswald O." ? (
-                      <img src="/oswald-o.jpg" alt={member.name} className="w-full h-full object-cover" />
-                    ) : member.name === "Ireoluwa O." ? (
-                      <img src="/ireoluwa-o.png" alt={member.name} className="w-full h-full object-cover" />                    
-                    ) : member.name === "Oluwatobiloba" ? (
-                      <img src="/oluwatobiloba.jpg" alt={member.name} className="w-full h-full object-cover" />
-                    ) : member.name === "Oluwanifemi A." ? (
-                      <img src="/oluwanifemi-a.jpg" alt={member.name} className="w-full h-full object-cover" />
-                    ) : member.name === "Lawrence F." ? (
-                      <img src="/lawrence-f.jpg" alt={member.name} className="w-full h-full object-cover" />                    
-                    ) : member.name === "Dolapo F." ? (
-                      <img src="/dolapo-f.jpg" alt={member.name} className="w-full h-full object-cover" />                  
-                    ) : member.name === "Ibrahim A." ? (
-                      <img src="/ibrahim-a.png" alt={member.name} className="w-full h-full object-cover" />
-                    ) : member.name === "Abiola A." ? ( 
-                      <img src="/abiola-a.jpg" alt={member.name} className="w-full h-full object-cover" />
-                    ) : member.name === "Issac O." ? (
-                      <img src="/sticker.png" alt={member.name} className="w-full h-full object-cover" />  
-                    ) : (
-                      <span className="text-zinc-600 font-bold text-lg">{member.name.split(' ').map(w => w[0]).join('')}</span>
-                    )}
-                  </div>
-                  <h3 className="font-display font-bold text-white">{member.name}</h3>
-                  <p className="text-sm text-zinc-500 mt-1">{member.role}</p>
-                </motion.div>
-              ))}
             </motion.div>
           </div>
         </section>
