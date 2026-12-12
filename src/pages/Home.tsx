@@ -270,11 +270,8 @@ export default function Home() {
                    text-zinc-300
                    "
                   >
-                   We build GIS-powered platforms, <br className= "block sm:hidden" />
-                  spatial infrastructure, and AI-driven systems <br className= "block sm:hidden" />
-                  that help governments, enterprises, <br className= "block sm:hidden" />
-                  and emerging markets make better <br className= "block sm:hidden" />
-                  location-based decisions.
+                   We build AI-powered <br className= "block sm:hidden" />
+                   and location-based products.
                 </motion.p>
                 <motion.div
                   initial={{ opacity: 0, y: 40 }}
@@ -606,8 +603,8 @@ export default function Home() {
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,210,160,0.1)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10"></div>
                   <img src="/Oscore-3.jpg" alt="Site Plan Georeferencing & Filed Mapping" className="w-full h-full object-cover" />
                 </div>
-                <h3 className="font-display text-xl font-bold text-white group-hover:text-[#00D2A0] transition-colors duration-300 mb-2">Landscape Architecture & Urban Design</h3>
-                <p className="text-zinc-400">DLC &mdash; Site Plan Georeferencing & Field Mapping.</p>
+                <h3 className="font-display text-xl font-bold text-white group-hover:text-[#00D2A0] transition-colors duration-300 mb-2">Site Plan Georeferencing & Filed Mapping</h3>
+                <p className="text-zinc-400">DLC &mdash; Transformation of CAD site plans to Georeferenced field datasets. .</p>
               </motion.a>
 
               <motion.a href="#" variants={fadeUp} className="snap-center shrink-0 w-[85vw] md:w-auto group cursor-pointer block">
@@ -847,101 +844,6 @@ export default function Home() {
           </div>
         </motion.section>
 
-        {/* Meet the Team */}
-        <section id="team" className="py-16 md:py-32 bg-zinc-900/30 border-t border-white/5 relative overflow-hidden">
-          <div className="max-w-7xl mx-auto px-5 md:px-6">
-            <motion.h2
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={fadeUp}
-              className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-8 md:mb-16 text-center"
-            >
-              Meet the Team
-            </motion.h2>
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-50px" }}
-              variants={staggerContainer}
-              className="auto-carousel flex overflow-x-auto snap-x snap-mandatory gap-6 pb-4 -mx-5 px-5 scrollbar-hide md:grid md:grid-cols-2 lg:grid-cols-4 md:gap-x-8 md:gap-y-12 md:mx-0 md:px-0 md:pb-0"
-            >
-              {/* Member 1 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/oswald-o.jpg" alt="Oswald O." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Oswald O.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">Founder / Lead Geospatial Strategist</p>
-              </motion.div>
-              {/* Member 2 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/ireoluwa-o.png" alt="Ireoluwa O." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Ireoluwa O.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">GIS Developer</p>
-              </motion.div>
-              {/* Member 3 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/lawrence-f.jpg" alt="Lawrence F." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Lawrence F.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">GIS / AI Specialist</p>
-              </motion.div>
-              {/* Member 4 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/dolapo-f.jpg" alt="Dolapo F." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Dolapo F.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">Surveyor / GIS Analyst</p>
-              </motion.div>
-              {/* Member 5 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/oluwanifemi-a.jpg" alt="Oluwanifemi A." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Oluwanifemi A.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">Assistant GIS Analyst</p>
-              </motion.div>
-              {/* Member 6 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/ibrahim-a.png" alt="Ibrahim A." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Ibrahim A.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">Assistant GIS Analyst & Surveyor</p>
-              </motion.div>
-              {/* Member 7 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/oluwatobiloba.jpg" alt="Oluwatobiloba" className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Oluwatobiloba</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">GIS Intern</p>
-              </motion.div>
-              {/* Member 8 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/abiola-a.jpg" alt="Abiola A." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Abiola A.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">GIS Intern</p>
-              </motion.div>
-              {/* Member 9 */}
-              <motion.div variants={fadeUp} className="snap-center shrink-0 w-[140px] md:w-auto flex flex-col items-center text-center group">
-                <div className="w-[100px] h-[100px] md:w-40 md:h-40 rounded-full bg-zinc-900 border border-white/10 overflow-hidden flex items-center justify-center mb-4 md:mb-6 group-hover:border-[#00D2A0]/50 transition-colors">
-                  <img src="/sticker.png" alt="Issac O." className="w-full h-full object-cover" />
-                </div>
-                <h3 className="font-display text-sm md:text-lg font-bold text-white">Issac O.</h3>
-                <p className="text-xs md:text-sm text-[#00D2A0] mt-1">Full Stack developer Intern</p>
-              </motion.div>
-            </motion.div>
-          </div>
-        </section>
-
         {/* Stats Bar - Original Metrics with Added Credibility Cards */}
         <motion.section
           initial="hidden"
@@ -1005,7 +907,7 @@ export default function Home() {
               className="text-center mb-12 md:mb-16"
             >
               <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight">
-                <span className="label-glow inline-block">How Can We Help?</span>
+                <span className="label-glow inline-block">Who are you?</span>
               </h2>
             </motion.div>
           </div>
